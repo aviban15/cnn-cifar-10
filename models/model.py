@@ -45,25 +45,25 @@ class Net(nn.Module):
             nn.ReLU(),
             )  # Output 32->32 | Channels 3->16 | RF 3 (jout=1)
 
-        # CONVOLUTION BLOCK 1
+        # CONVOLUTION BLOCK 1 (Depthwise Separable + Stride 2)
         self.convblock1 = nn.Sequential(
             DWSeparableConv(in_channels=16, out_channels=32, stride=1),
             DWSeparableConv(in_channels=32, out_channels=64, stride=2),
         )  # Output 32->16 | Channels 16->64 | RF 7 (jout=2)
 
-        # CONVOLUTION BLOCK 2
+        # CONVOLUTION BLOCK 2 (Depthwise Separable + Stride 2)
         self.convblock2 = nn.Sequential(
             DWSeparableConv(in_channels=64, out_channels=64, stride=1),
             DWSeparableConv(in_channels=64, out_channels=128, stride=2),
         )  # Output 16->08 | Channels 64->128 | RF 15 (jout=4)
 
-        # CONVOLUTION BLOCK 3
+        # CONVOLUTION BLOCK 3 (Depthwise Separable + Dilation 2)
         self.convblock3 = nn.Sequential(
             DWSeparableConv(in_channels=128, out_channels=128, stride=1),
             DWSeparableConv(in_channels=128, out_channels=192, stride=1, dilation=2),
         )  # Output 08->08 | Channels 128->192 | RF 39 (jout=4)
 
-        # CONVOLUTION BLOCK 4
+        # CONVOLUTION BLOCK 4 (Depthwise Separable + Stride 2)
         self.convblock4 = nn.Sequential(
             DWSeparableConv(in_channels=192, out_channels=192, stride=1),
             DWSeparableConv(in_channels=192, out_channels=256, stride=2),
