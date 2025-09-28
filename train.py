@@ -9,7 +9,7 @@ import torch.optim as optim
 from torch.optim.lr_scheduler import StepLR
 from torch.optim.lr_scheduler import CosineAnnealingLR
 
-# Albumentation package
+# Albumentations package
 import albumentations as A
 from albumentations.pytorch import ToTensorV2
 
@@ -22,6 +22,19 @@ from models.model import Net
 
 # Set seed
 SEED = 1
+
+# CIFAR-10 dataset wrapper for albumentations augmentation
+class CIFAR10Albumentations(datasets.CIFAR10):
+    def __init__(self, root, train=True, transform=None, download=False):
+        super().__init__(root=root, train=train, download=download)
+        self.aug = transform
+
+    def __getitem__(self, idx):
+        img, label = super().__getitem__(idx)
+        img = np.array(img)  # PIL → NumPy (HWC)
+        if self.aug:
+            img = self.aug(image=img)['image']
+        return img, label
 
 # Data preparation function
 def prepare_data(batch_size=128, num_workers=4):
@@ -60,27 +73,15 @@ def prepare_data(batch_size=128, num_workers=4):
     ])
 
     ## Train & Test Datasets ##
-    # CIFAR-10 dataset wrapper for albumentations augmentation
-    class CIFAR10Albumentations(datasets.CIFAR10):
-        def __init__(self, root, train=True, transform=None, download=False):
-            super().__init__(root=root, train=train, download=download)
-            self.aug = transform
-
-        def __getitem__(self, idx):
-            img, label = super().__getitem__(idx)
-            img = np.array(img)  # PIL → NumPy (HWC)
-            if self.aug:
-                img = self.aug(image=img)['image']
-            return img, label
-
-    # Fetch CIFAR-10 data and apply transforms
-    train = CIFAR10Albumentations(root='./data', train=True, download=True, transform=train_transforms)
-    test = CIFAR10Albumentations(root='./data', train=False, download=True, transform=test_transforms)
+    # Fetch/load CIFAR-10 data and apply transforms
+    download = False
+    train = CIFAR10Albumentations(root='./data', train=True, download=download, transform=train_transforms)
+    test = CIFAR10Albumentations(root='./data', train=False, download=download, transform=test_transforms)
 
     ## Train & Test DataLoaders ##
-    # Check CUDA
+    # Check cuda/mps
     cuda = torch.cuda.is_available()
-    print("CUDA Available?", cuda)
+    mps = torch.backends.mps.is_available()
 
     # For reproducibility
     torch.manual_seed(SEED)
@@ -88,7 +89,11 @@ def prepare_data(batch_size=128, num_workers=4):
         torch.cuda.manual_seed(SEED)
 
     # Dataloader arguments
-    dataloader_args = dict(shuffle=True, batch_size=batch_size, num_workers=num_workers, pin_memory=True) if cuda else dict(shuffle=True, batch_size=64)
+    dataloader_args = (
+        dict(shuffle=True, batch_size=batch_size, num_workers=num_workers, pin_memory=True) if cuda
+        else dict(shuffle=True, batch_size=batch_size, num_workers=num_workers) if mps
+        else dict(shuffle=True, batch_size=64)
+    )
 
     # Train dataloader
     train_loader = torch.utils.data.DataLoader(train, **dataloader_args)
@@ -107,12 +112,17 @@ def prepare_data(batch_size=128, num_workers=4):
 # Model training function
 def train_model(model, train_loader, test_loader, epochs):
     ## Model Params ##
-    # Model summary
-    use_cuda = torch.cuda.is_available()
-    device = torch.device("cuda" if use_cuda else "cpu")
+    # Model summary (with cpu; no mps support)
+    summary(model.cpu(), input_size=(3, 32, 32))
+
+    # Move model to cuda/mps if available
+    device = torch.device(
+        'cuda' if torch.cuda.is_available()
+        else 'mps' if torch.backends.mps.is_available()
+        else 'cpu'
+    )
     print('Device =', device)
     model.to(device)
-    summary(model, input_size=(3, 32, 32))
 
     ## Train & Test Workflows ##
     # For visualization
@@ -192,7 +202,7 @@ def train_model(model, train_loader, test_loader, epochs):
     return train_losses, test_losses, train_acc, test_acc
 
 # Main function
-if __name__ == '__main__':
+if __name__ == '__main__':    
     # Prepare data
     train_loader, test_loader = prepare_data(batch_size=128, num_workers=4)
 
