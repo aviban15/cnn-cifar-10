@@ -1,0 +1,319 @@
+EPOCH: 0 | LR: 0.010000
+Loss=1.6525 Batch_id=390 Accuracy=28.35: 100%|██████████| 391/391 [00:21<00:00, 18.27it/s]
+Test set: Average loss: 1.5722, Accuracy: 4244/10000 (42.44%)
+
+EPOCH: 1 | LR: 0.009996
+Loss=1.4533 Batch_id=390 Accuracy=43.03: 100%|██████████| 391/391 [00:21<00:00, 18.26it/s]
+Test set: Average loss: 1.3360, Accuracy: 5097/10000 (50.97%)
+
+EPOCH: 2 | LR: 0.009985
+Loss=1.4352 Batch_id=390 Accuracy=49.94: 100%|██████████| 391/391 [00:22<00:00, 17.54it/s]
+Test set: Average loss: 1.2330, Accuracy: 5593/10000 (55.93%)
+
+EPOCH: 3 | LR: 0.009965
+Loss=1.0469 Batch_id=390 Accuracy=55.10: 100%|██████████| 391/391 [00:22<00:00, 17.36it/s]
+Test set: Average loss: 1.0558, Accuracy: 6197/10000 (61.97%)
+
+EPOCH: 4 | LR: 0.009939
+Loss=1.1390 Batch_id=390 Accuracy=58.22: 100%|██████████| 391/391 [00:22<00:00, 17.21it/s]
+Test set: Average loss: 0.9685, Accuracy: 6546/10000 (65.46%)
+
+EPOCH: 5 | LR: 0.009904
+Loss=1.1161 Batch_id=390 Accuracy=60.79: 100%|██████████| 391/391 [00:22<00:00, 17.35it/s]
+Test set: Average loss: 0.9311, Accuracy: 6655/10000 (66.55%)
+
+EPOCH: 6 | LR: 0.009862
+Loss=1.3015 Batch_id=390 Accuracy=63.57: 100%|██████████| 391/391 [00:25<00:00, 15.29it/s]
+Test set: Average loss: 0.8649, Accuracy: 6920/10000 (69.20%)
+
+EPOCH: 7 | LR: 0.009812
+Loss=1.1071 Batch_id=390 Accuracy=65.07: 100%|██████████| 391/391 [00:23<00:00, 16.99it/s]
+Test set: Average loss: 0.8019, Accuracy: 7210/10000 (72.10%)
+
+EPOCH: 8 | LR: 0.009756
+Loss=0.9794 Batch_id=390 Accuracy=67.21: 100%|██████████| 391/391 [00:23<00:00, 16.88it/s]
+Test set: Average loss: 0.8173, Accuracy: 7132/10000 (71.32%)
+
+EPOCH: 9 | LR: 0.009691
+Loss=0.9772 Batch_id=390 Accuracy=68.16: 100%|██████████| 391/391 [00:21<00:00, 18.29it/s]
+Test set: Average loss: 0.7325, Accuracy: 7406/10000 (74.06%)
+
+EPOCH: 10 | LR: 0.009620
+Loss=0.7820 Batch_id=390 Accuracy=69.56: 100%|██████████| 391/391 [00:21<00:00, 18.18it/s]
+Test set: Average loss: 0.7360, Accuracy: 7454/10000 (74.54%)
+
+EPOCH: 11 | LR: 0.009541
+Loss=0.8343 Batch_id=390 Accuracy=70.34: 100%|██████████| 391/391 [00:23<00:00, 16.91it/s]
+Test set: Average loss: 0.6873, Accuracy: 7583/10000 (75.83%)
+
+EPOCH: 12 | LR: 0.009456
+Loss=0.6685 Batch_id=390 Accuracy=71.22: 100%|██████████| 391/391 [00:22<00:00, 17.33it/s]
+Test set: Average loss: 0.6807, Accuracy: 7655/10000 (76.55%)
+
+EPOCH: 13 | LR: 0.009363
+Loss=0.8933 Batch_id=390 Accuracy=71.99: 100%|██████████| 391/391 [00:22<00:00, 17.41it/s]
+Test set: Average loss: 0.7292, Accuracy: 7458/10000 (74.58%)
+
+EPOCH: 14 | LR: 0.009264
+Loss=0.5166 Batch_id=390 Accuracy=72.62: 100%|██████████| 391/391 [00:22<00:00, 17.43it/s]
+Test set: Average loss: 0.6519, Accuracy: 7719/10000 (77.19%)
+
+EPOCH: 15 | LR: 0.009158
+Loss=0.8063 Batch_id=390 Accuracy=73.51: 100%|██████████| 391/391 [00:21<00:00, 18.39it/s]
+Test set: Average loss: 0.6375, Accuracy: 7719/10000 (77.19%)
+
+EPOCH: 16 | LR: 0.009046
+Loss=0.8004 Batch_id=390 Accuracy=74.34: 100%|██████████| 391/391 [00:21<00:00, 18.10it/s]
+Test set: Average loss: 0.6505, Accuracy: 7681/10000 (76.81%)
+
+EPOCH: 17 | LR: 0.008928
+Loss=0.6944 Batch_id=390 Accuracy=74.36: 100%|██████████| 391/391 [00:22<00:00, 17.53it/s]
+Test set: Average loss: 0.6228, Accuracy: 7822/10000 (78.22%)
+
+EPOCH: 18 | LR: 0.008803
+Loss=0.7575 Batch_id=390 Accuracy=75.05: 100%|██████████| 391/391 [00:22<00:00, 17.26it/s]
+Test set: Average loss: 0.5942, Accuracy: 7904/10000 (79.04%)
+
+EPOCH: 19 | LR: 0.008673
+Loss=0.8474 Batch_id=390 Accuracy=75.60: 100%|██████████| 391/391 [00:22<00:00, 17.52it/s]
+Test set: Average loss: 0.6025, Accuracy: 7901/10000 (79.01%)
+
+EPOCH: 20 | LR: 0.008537
+Loss=0.7448 Batch_id=390 Accuracy=75.81: 100%|██████████| 391/391 [00:22<00:00, 17.22it/s]
+Test set: Average loss: 0.6103, Accuracy: 7853/10000 (78.53%)
+
+EPOCH: 21 | LR: 0.008396
+Loss=0.6383 Batch_id=390 Accuracy=76.34: 100%|██████████| 391/391 [00:23<00:00, 16.48it/s]
+Test set: Average loss: 0.5724, Accuracy: 7956/10000 (79.56%)
+
+EPOCH: 22 | LR: 0.008249
+Loss=1.0362 Batch_id=390 Accuracy=76.63: 100%|██████████| 391/391 [00:26<00:00, 14.58it/s]
+Test set: Average loss: 0.5732, Accuracy: 7984/10000 (79.84%)
+
+EPOCH: 23 | LR: 0.008097
+Loss=0.6705 Batch_id=390 Accuracy=77.27: 100%|██████████| 391/391 [00:25<00:00, 15.62it/s]
+Test set: Average loss: 0.5623, Accuracy: 8050/10000 (80.50%)
+
+EPOCH: 24 | LR: 0.007941
+Loss=0.5509 Batch_id=390 Accuracy=77.26: 100%|██████████| 391/391 [00:22<00:00, 17.19it/s]
+Test set: Average loss: 0.5716, Accuracy: 8005/10000 (80.05%)
+
+EPOCH: 25 | LR: 0.007780
+Loss=0.6846 Batch_id=390 Accuracy=77.89: 100%|██████████| 391/391 [00:22<00:00, 17.46it/s]
+Test set: Average loss: 0.5409, Accuracy: 8136/10000 (81.36%)
+
+EPOCH: 26 | LR: 0.007615
+Loss=0.7880 Batch_id=390 Accuracy=77.91: 100%|██████████| 391/391 [00:22<00:00, 17.69it/s]
+Test set: Average loss: 0.5412, Accuracy: 8153/10000 (81.53%)
+
+EPOCH: 27 | LR: 0.007446
+Loss=0.7641 Batch_id=390 Accuracy=78.25: 100%|██████████| 391/391 [00:22<00:00, 17.58it/s]
+Test set: Average loss: 0.5458, Accuracy: 8076/10000 (80.76%)
+
+EPOCH: 28 | LR: 0.007273
+Loss=0.6278 Batch_id=390 Accuracy=78.82: 100%|██████████| 391/391 [00:22<00:00, 17.54it/s]
+Test set: Average loss: 0.5342, Accuracy: 8133/10000 (81.33%)
+
+EPOCH: 29 | LR: 0.007096
+Loss=0.7979 Batch_id=390 Accuracy=79.22: 100%|██████████| 391/391 [00:22<00:00, 17.05it/s]
+Test set: Average loss: 0.5263, Accuracy: 8156/10000 (81.56%)
+
+EPOCH: 30 | LR: 0.006917
+Loss=0.6100 Batch_id=390 Accuracy=79.22: 100%|██████████| 391/391 [00:22<00:00, 17.02it/s]
+Test set: Average loss: 0.5290, Accuracy: 8159/10000 (81.59%)
+
+EPOCH: 31 | LR: 0.006734
+Loss=0.6212 Batch_id=390 Accuracy=79.38: 100%|██████████| 391/391 [00:26<00:00, 14.95it/s]
+Test set: Average loss: 0.5302, Accuracy: 8174/10000 (81.74%)
+
+EPOCH: 32 | LR: 0.006549
+Loss=0.6306 Batch_id=390 Accuracy=79.97: 100%|██████████| 391/391 [00:22<00:00, 17.27it/s]
+Test set: Average loss: 0.5111, Accuracy: 8227/10000 (82.27%)
+
+EPOCH: 33 | LR: 0.006361
+Loss=0.6245 Batch_id=390 Accuracy=79.97: 100%|██████████| 391/391 [00:24<00:00, 15.80it/s]
+Test set: Average loss: 0.5280, Accuracy: 8170/10000 (81.70%)
+
+EPOCH: 34 | LR: 0.006171
+Loss=0.5083 Batch_id=390 Accuracy=80.45: 100%|██████████| 391/391 [00:23<00:00, 16.39it/s]
+Test set: Average loss: 0.4885, Accuracy: 8336/10000 (83.36%)
+
+EPOCH: 35 | LR: 0.005979
+Loss=0.7626 Batch_id=390 Accuracy=80.88: 100%|██████████| 391/391 [00:24<00:00, 15.93it/s]
+Test set: Average loss: 0.4945, Accuracy: 8294/10000 (82.94%)
+
+EPOCH: 36 | LR: 0.005786
+Loss=0.5129 Batch_id=390 Accuracy=80.96: 100%|██████████| 391/391 [00:23<00:00, 16.99it/s]
+Test set: Average loss: 0.5077, Accuracy: 8252/10000 (82.52%)
+
+EPOCH: 37 | LR: 0.005592
+Loss=0.4967 Batch_id=390 Accuracy=80.97: 100%|██████████| 391/391 [00:23<00:00, 16.75it/s]
+Test set: Average loss: 0.4967, Accuracy: 8306/10000 (83.06%)
+
+EPOCH: 38 | LR: 0.005397
+Loss=0.6464 Batch_id=390 Accuracy=81.00: 100%|██████████| 391/391 [00:23<00:00, 16.71it/s]
+Test set: Average loss: 0.5001, Accuracy: 8274/10000 (82.74%)
+
+EPOCH: 39 | LR: 0.005201
+Loss=0.6071 Batch_id=390 Accuracy=81.43: 100%|██████████| 391/391 [00:23<00:00, 16.32it/s]
+Test set: Average loss: 0.4844, Accuracy: 8344/10000 (83.44%)
+
+EPOCH: 40 | LR: 0.005005
+Loss=0.8345 Batch_id=390 Accuracy=81.53: 100%|██████████| 391/391 [00:23<00:00, 16.32it/s]
+Test set: Average loss: 0.4854, Accuracy: 8354/10000 (83.54%)
+
+EPOCH: 41 | LR: 0.004809
+Loss=0.4161 Batch_id=390 Accuracy=81.69: 100%|██████████| 391/391 [00:23<00:00, 16.85it/s]
+Test set: Average loss: 0.4765, Accuracy: 8408/10000 (84.08%)
+
+EPOCH: 42 | LR: 0.004613
+Loss=0.7334 Batch_id=390 Accuracy=82.07: 100%|██████████| 391/391 [00:23<00:00, 16.72it/s]
+Test set: Average loss: 0.4711, Accuracy: 8389/10000 (83.89%)
+
+EPOCH: 43 | LR: 0.004418
+Loss=0.7104 Batch_id=390 Accuracy=82.13: 100%|██████████| 391/391 [00:22<00:00, 17.34it/s]
+Test set: Average loss: 0.5043, Accuracy: 8322/10000 (83.22%)
+
+EPOCH: 44 | LR: 0.004224
+Loss=0.6464 Batch_id=390 Accuracy=82.08: 100%|██████████| 391/391 [00:22<00:00, 17.57it/s]
+Test set: Average loss: 0.4601, Accuracy: 8463/10000 (84.63%)
+
+EPOCH: 45 | LR: 0.004031
+Loss=0.5333 Batch_id=390 Accuracy=82.50: 100%|██████████| 391/391 [00:22<00:00, 17.40it/s]
+Test set: Average loss: 0.4617, Accuracy: 8442/10000 (84.42%)
+
+EPOCH: 46 | LR: 0.003839
+Loss=0.5619 Batch_id=390 Accuracy=82.68: 100%|██████████| 391/391 [00:22<00:00, 17.04it/s]
+Test set: Average loss: 0.4645, Accuracy: 8466/10000 (84.66%)
+
+EPOCH: 47 | LR: 0.003649
+Loss=0.4129 Batch_id=390 Accuracy=82.75: 100%|██████████| 391/391 [00:23<00:00, 16.74it/s]
+Test set: Average loss: 0.4716, Accuracy: 8431/10000 (84.31%)
+
+EPOCH: 48 | LR: 0.003461
+Loss=0.5619 Batch_id=390 Accuracy=82.94: 100%|██████████| 391/391 [00:23<00:00, 16.92it/s]
+Test set: Average loss: 0.4650, Accuracy: 8475/10000 (84.75%)
+
+EPOCH: 49 | LR: 0.003276
+Loss=0.6397 Batch_id=390 Accuracy=83.18: 100%|██████████| 391/391 [00:23<00:00, 16.98it/s]
+Test set: Average loss: 0.4752, Accuracy: 8424/10000 (84.24%)
+
+EPOCH: 50 | LR: 0.003093
+Loss=0.3476 Batch_id=390 Accuracy=83.22: 100%|██████████| 391/391 [00:23<00:00, 16.96it/s]
+Test set: Average loss: 0.4555, Accuracy: 8467/10000 (84.67%)
+
+EPOCH: 51 | LR: 0.002914
+Loss=0.4132 Batch_id=390 Accuracy=83.07: 100%|██████████| 391/391 [00:23<00:00, 16.83it/s]
+Test set: Average loss: 0.4611, Accuracy: 8470/10000 (84.70%)
+
+EPOCH: 52 | LR: 0.002737
+Loss=0.4479 Batch_id=390 Accuracy=83.55: 100%|██████████| 391/391 [00:22<00:00, 17.14it/s]
+Test set: Average loss: 0.4539, Accuracy: 8468/10000 (84.68%)
+
+EPOCH: 53 | LR: 0.002564
+Loss=0.4379 Batch_id=390 Accuracy=83.73: 100%|██████████| 391/391 [00:22<00:00, 17.73it/s]
+Test set: Average loss: 0.4614, Accuracy: 8459/10000 (84.59%)
+
+EPOCH: 54 | LR: 0.002395
+Loss=0.4201 Batch_id=390 Accuracy=83.64: 100%|██████████| 391/391 [00:21<00:00, 17.80it/s]
+Test set: Average loss: 0.4524, Accuracy: 8500/10000 (85.00%)
+
+EPOCH: 55 | LR: 0.002230
+Loss=0.3721 Batch_id=390 Accuracy=83.85: 100%|██████████| 391/391 [00:22<00:00, 17.22it/s]
+Test set: Average loss: 0.4455, Accuracy: 8486/10000 (84.86%)
+
+EPOCH: 56 | LR: 0.002069
+Loss=0.5614 Batch_id=390 Accuracy=83.92: 100%|██████████| 391/391 [00:23<00:00, 16.87it/s]
+Test set: Average loss: 0.4486, Accuracy: 8506/10000 (85.06%)
+
+EPOCH: 57 | LR: 0.001913
+Loss=0.4297 Batch_id=390 Accuracy=84.25: 100%|██████████| 391/391 [00:23<00:00, 16.89it/s]
+Test set: Average loss: 0.4512, Accuracy: 8483/10000 (84.83%)
+
+EPOCH: 58 | LR: 0.001761
+Loss=0.5059 Batch_id=390 Accuracy=84.40: 100%|██████████| 391/391 [00:22<00:00, 17.03it/s]
+Test set: Average loss: 0.4418, Accuracy: 8505/10000 (85.05%)
+
+EPOCH: 59 | LR: 0.001614
+Loss=0.5262 Batch_id=390 Accuracy=84.31: 100%|██████████| 391/391 [00:22<00:00, 17.19it/s]
+Test set: Average loss: 0.4442, Accuracy: 8510/10000 (85.10%)
+
+EPOCH: 60 | LR: 0.001473
+Loss=0.3369 Batch_id=390 Accuracy=84.47: 100%|██████████| 391/391 [00:21<00:00, 18.06it/s]
+Test set: Average loss: 0.4426, Accuracy: 8534/10000 (85.34%)
+
+EPOCH: 61 | LR: 0.001337
+Loss=0.6308 Batch_id=390 Accuracy=84.64: 100%|██████████| 391/391 [00:21<00:00, 17.96it/s]
+Test set: Average loss: 0.4420, Accuracy: 8546/10000 (85.46%)
+
+EPOCH: 62 | LR: 0.001207
+Loss=0.5682 Batch_id=390 Accuracy=84.55: 100%|██████████| 391/391 [00:22<00:00, 17.70it/s]
+Test set: Average loss: 0.4442, Accuracy: 8530/10000 (85.30%)
+
+EPOCH: 63 | LR: 0.001082
+Loss=0.4118 Batch_id=390 Accuracy=84.96: 100%|██████████| 391/391 [00:22<00:00, 17.22it/s]
+Test set: Average loss: 0.4399, Accuracy: 8551/10000 (85.51%)
+
+EPOCH: 64 | LR: 0.000964
+Loss=0.3970 Batch_id=390 Accuracy=84.81: 100%|██████████| 391/391 [00:22<00:00, 17.24it/s]
+Test set: Average loss: 0.4374, Accuracy: 8542/10000 (85.42%)
+
+EPOCH: 65 | LR: 0.000852
+Loss=0.4764 Batch_id=390 Accuracy=84.66: 100%|██████████| 391/391 [00:22<00:00, 17.30it/s]
+Test set: Average loss: 0.4381, Accuracy: 8545/10000 (85.45%)
+
+EPOCH: 66 | LR: 0.000746
+Loss=0.4837 Batch_id=390 Accuracy=85.11: 100%|██████████| 391/391 [00:22<00:00, 17.26it/s]
+Test set: Average loss: 0.4387, Accuracy: 8549/10000 (85.49%)
+
+EPOCH: 67 | LR: 0.000647
+Loss=0.4014 Batch_id=390 Accuracy=85.03: 100%|██████████| 391/391 [00:21<00:00, 17.98it/s]
+Test set: Average loss: 0.4355, Accuracy: 8547/10000 (85.47%)
+
+EPOCH: 68 | LR: 0.000554
+Loss=0.3855 Batch_id=390 Accuracy=85.05: 100%|██████████| 391/391 [00:21<00:00, 18.14it/s]
+Test set: Average loss: 0.4350, Accuracy: 8559/10000 (85.59%)
+
+EPOCH: 69 | LR: 0.000469
+Loss=0.4676 Batch_id=390 Accuracy=85.44: 100%|██████████| 391/391 [00:22<00:00, 17.64it/s]
+Test set: Average loss: 0.4369, Accuracy: 8553/10000 (85.53%)
+
+EPOCH: 70 | LR: 0.000390
+Loss=0.3299 Batch_id=390 Accuracy=85.09: 100%|██████████| 391/391 [00:22<00:00, 17.31it/s]
+Test set: Average loss: 0.4335, Accuracy: 8579/10000 (85.79%)
+
+EPOCH: 71 | LR: 0.000319
+Loss=0.5697 Batch_id=390 Accuracy=85.35: 100%|██████████| 391/391 [00:22<00:00, 17.28it/s]
+Test set: Average loss: 0.4374, Accuracy: 8564/10000 (85.64%)
+
+EPOCH: 72 | LR: 0.000254
+Loss=0.4666 Batch_id=390 Accuracy=85.36: 100%|██████████| 391/391 [00:22<00:00, 17.16it/s]
+Test set: Average loss: 0.4341, Accuracy: 8571/10000 (85.71%)
+
+EPOCH: 73 | LR: 0.000198
+Loss=0.3058 Batch_id=390 Accuracy=85.31: 100%|██████████| 391/391 [00:22<00:00, 17.22it/s]
+Test set: Average loss: 0.4332, Accuracy: 8567/10000 (85.67%)
+
+EPOCH: 74 | LR: 0.000148
+Loss=0.4986 Batch_id=390 Accuracy=85.52: 100%|██████████| 391/391 [00:22<00:00, 17.74it/s]
+Test set: Average loss: 0.4338, Accuracy: 8571/10000 (85.71%)
+
+EPOCH: 75 | LR: 0.000106
+Loss=0.5052 Batch_id=390 Accuracy=85.47: 100%|██████████| 391/391 [00:21<00:00, 18.11it/s]
+Test set: Average loss: 0.4352, Accuracy: 8579/10000 (85.79%)
+
+EPOCH: 76 | LR: 0.000071
+Loss=0.6133 Batch_id=390 Accuracy=85.52: 100%|██████████| 391/391 [00:21<00:00, 17.86it/s]
+Test set: Average loss: 0.4332, Accuracy: 8574/10000 (85.74%)
+
+EPOCH: 77 | LR: 0.000045
+Loss=0.2110 Batch_id=390 Accuracy=85.41: 100%|██████████| 391/391 [00:22<00:00, 17.13it/s]
+Test set: Average loss: 0.4321, Accuracy: 8585/10000 (85.85%)
+
+EPOCH: 78 | LR: 0.000025
+Loss=0.3437 Batch_id=390 Accuracy=85.50: 100%|██████████| 391/391 [00:23<00:00, 16.89it/s]
+Test set: Average loss: 0.4331, Accuracy: 8566/10000 (85.66%)
+
+EPOCH: 79 | LR: 0.000014
+Loss=0.5559 Batch_id=390 Accuracy=85.53: 100%|██████████| 391/391 [00:22<00:00, 17.11it/s]
+Test set: Average loss: 0.4357, Accuracy: 8557/10000 (85.57%)
