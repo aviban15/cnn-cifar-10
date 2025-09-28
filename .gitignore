@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS files
+.DS_Store
+
+# Juputer notebooks
+notebooks/
+*.ipynb
+
+# UV lock file
+uv.lock
