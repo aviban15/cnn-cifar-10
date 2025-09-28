@@ -17,9 +17,13 @@ from albumentations.pytorch import ToTensorV2
 import numpy as np
 from tqdm import tqdm
 
+# Import the model
+from models.model import Net
+
 # Set seed
 SEED = 1
 
+# Data preparation function
 def prepare_data(batch_size=128, num_workers=4):
     ## Data Transformations ##
     # Train data transformations (albumentations)
@@ -99,3 +103,101 @@ def prepare_data(batch_size=128, num_workers=4):
     print(labels.shape)
 
     return train_loader, test_loader
+
+# Model training function
+def train_model(model, train_loader, test_loader, epochs):
+    ## Model Params ##
+    # Model summary
+    use_cuda = torch.cuda.is_available()
+    device = torch.device("cuda" if use_cuda else "cpu")
+    print('Device =', device)
+    model.to(device)
+    summary(model, input_size=(3, 32, 32))
+
+    ## Train & Test Workflows ##
+    # For visualization
+    train_losses = []
+    test_losses = []
+    train_acc = []
+    test_acc = []
+
+    # Train workflow
+    def train(model, device, train_loader, optimizer, epochs):
+        model.train()  # Set to train mode
+        pbar = tqdm(train_loader)
+        correct = 0
+        processed = 0
+
+        for batch_idx, (data, target) in enumerate(pbar):
+            # Get samples
+            data, target = data.to(device), target.to(device)
+
+            # Initialize gradients to zero
+            optimizer.zero_grad()
+
+            # Predict using model
+            y_pred = model(data)
+
+            # Calculate loss
+            loss = F.nll_loss(y_pred, target)
+            train_losses.append(loss)
+
+            # Backpropagation
+            loss.backward()
+            optimizer.step()
+
+            # Calculate accuracy
+            pred = y_pred.argmax(dim=1, keepdim=True)  # Get the index of the max log-probability
+            correct += pred.eq(target.view_as(pred)).sum().item()
+            processed += len(data)
+
+            # Update tqdm progress bar
+            pbar.set_description(desc= f'Loss={loss.item():.4f} Batch_id={batch_idx} Accuracy={100*correct/processed:.2f}')
+            train_acc.append(100*correct/processed)
+
+    # Test workflow
+    def test(model, device, test_loader):
+        model.eval()  # Set to evaluation mode
+        test_loss = 0
+        correct = 0
+
+        with torch.no_grad():
+            for data, target in test_loader:
+                data, target = data.to(device), target.to(device)
+                output = model(data)
+                test_loss += F.nll_loss(output, target, reduction='sum').item()  # Sum up batch loss
+                pred = output.argmax(dim=1, keepdim=True)  # Get the index of the max log-probability
+                correct += pred.eq(target.view_as(pred)).sum().item()
+
+        test_loss /= len(test_loader.dataset)  # Average loss
+        test_losses.append(test_loss)
+
+        print('Test set: Average loss: {:.4f}, Accuracy: {}/{} ({:.2f}%)\n'.format(
+            test_loss, correct, len(test_loader.dataset),
+            100. * correct / len(test_loader.dataset)
+            ))
+        test_acc.append(100. * correct / len(test_loader.dataset))
+    
+    ## Training & Testing the Model ##
+    # Model training and results
+    optimizer = optim.SGD(model.parameters(), lr=0.01, momentum=0.9, weight_decay=1e-4)
+    scheduler = CosineAnnealingLR(optimizer, T_max=epochs, eta_min=1e-5)
+
+    for epoch in range(epochs):
+        print(f'EPOCH: {epoch} | LR: {scheduler.get_last_lr()[0]:.6f}')
+        train(model, device, train_loader, optimizer, epoch)
+        scheduler.step()
+        test(model, device, test_loader)
+    
+    return train_losses, test_losses, train_acc, test_acc
+
+# Main function
+if __name__ == '__main__':
+    # Prepare data
+    train_loader, test_loader = prepare_data(batch_size=128, num_workers=4)
+
+    # Initialize the model
+    model = Net()
+
+    # Train the model
+    _ = train_model(model=model, train_loader=train_loader, test_loader=test_loader, epochs=80)
